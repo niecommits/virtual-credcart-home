@@ -1,0 +1,5 @@
+{
+  "name":"Virtual Credit","short_name":"Virtual Credit","start_url":"./","scope":"./","display":"standalone",
+  "background_color":"#f5f4f0","theme_color":"#f5f4f0","description":"Личная виртуальная кредитная линия",
+  "icons":[]
+}
